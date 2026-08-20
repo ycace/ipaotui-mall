@@ -1,3 +1,5 @@
+
+
 # 微信小程序-爱跑腿外卖
 
 ## 配置
@@ -11,6 +13,8 @@ wx.setStorageSync('debug', true)
 // 正式域名
 wx.removeStorageSync('debug')
 ```
+
+修改 `debug` 后需重新编译/重启小程序，使 `app/config.js` 重新读取域名配置。
 
 ### request合法域名
 
